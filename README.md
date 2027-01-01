@@ -19,6 +19,7 @@
 - 🌱 I'm currently leveling up on **Vue 3 / Nuxt**, **AI agents**, and **n8n** workflows
 - 💞️ I'm open to collaborate on **Flutter packages**, **Laravel SaaS** ideas, and **AI-powered tooling**
 - 🏆 Top contributor (38 commits) to [**flutter-bond**](https://github.com/flutterbond/flutter-bond) `178★` — a Flutter starter template
+- 🔧 Contributor to the official [**Laravel Go**](https://github.com/laravel/go-framework) framework — found a console prompt bug and co-authored the merged fix ([#985](https://github.com/laravel/go-framework/pull/985))
 - 📫 Reach me: [LinkedIn](https://www.linkedin.com/in/mohamed-alwhaidi/) · [Twitter](https://twitter.com/mmd_issam) · alwhaidim@gmail.com
 - ⚡ Fun fact: I vibe-code with AI daily 🤖
 
@@ -56,6 +57,7 @@
 ## 🚀 Featured Projects
 
 - 🏆 **[flutter-bond](https://github.com/flutterbond/flutter-bond)** `178★` — **Top contributor (38 commits)** to this opinionated Flutter starter template.
+- 🔧 **[laravel/go-framework](https://github.com/laravel/go-framework)** — Reported that console prompt defaults skipped `Required` and `Validate` ([#871](https://github.com/laravel/go-framework/issues/871)) and co-authored the fix merged into the official Laravel Go framework ([#985](https://github.com/laravel/go-framework/pull/985)).
 - **[Searchable-Listview](https://github.com/mohamedalwhaidi/Searchable-Listview)** — A Flutter widget for filtering ListViews with a built-in search input.
 - **[delete_unused_assets](https://github.com/mohamedalwhaidi/delete_unused_assets)** — Dart CLI tool to find and remove unused assets from Flutter projects.
 - **[playwright-attach-chrome](https://github.com/mohamedalwhaidi/playwright-attach-chrome)** — TypeScript helper for attaching Playwright to an already-running Chrome instance.
